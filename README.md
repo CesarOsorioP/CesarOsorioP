@@ -62,7 +62,7 @@
 
  <div align=center>
   
-[![](https://github-readme-stats.vercel.app/api/top-langs?username=CesarOsorioP&show_icons=true&locale=en&layout=compact&theme=radical)]()  
+[![](github-stats-extended.vercel.app/api/top-langs?username=CesarOsorioP&show_icons=true&locale=en&layout=compact&theme=radical)]()  
   
  </div>
 
